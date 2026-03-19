@@ -1,4 +1,4 @@
-import Dentist from "../models/Dentist.js";
+import Dentist from "../schema/Dentist.js";
 
 export const fetchAllDentistsService = async () => {
   return await Dentist.find().sort({ createdAt: -1 });
