@@ -322,15 +322,15 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
 ### **Test User Account**
 
 ```
-Email: user@example.com
-Password: password123
+Email: kunal@gmail.com
+Password: kunal123
 ```
 
 ### **Test Admin Account**
 
 ```
-Email: admin@example.com
-Password: password123
+Email: vinay@gmail.com
+Password: Vinay123
 Role: admin
 ```
 

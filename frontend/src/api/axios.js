@@ -1,7 +1,8 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api",
+  // baseURL: "http://localhost:5000/api",
+  baseURL: "https://dentist-appointment-fafo.onrender.com/api",
 });
 
 API.interceptors.request.use((req) => {
